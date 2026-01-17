@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Forever ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div id="cover" class="cover-overlay">
+        <div class="gift-container" onclick="openSurprise()">
+            <div class="gift-box-large">🎁</div>
+            <p class="stylish-entry-text">A little surprise for you...</p>
+        </div>
+    </div>
+
+    <main id="main-content" class="hidden">
+        <section class="hero">
+            <div id="heart-container"></div>
+            <div class="glass-card">
+                <h1 id="typewriter"></h1>
+                <p class="hero-sub">You are the melody my heart beats to. ❤️</p>
+                <button class="romantic-btn" onclick="scrollToSection('gallery')">Start the Celebration</button>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <h2 class="romantic-title">Our Beautiful Memories</h2>
+            <div class="photo-grid">
+                <div class="photo-card float-anim-1">
+                    <img src="p1.jpeg" alt="Memory">
+                    <div class="card-overlay"><p>The moment I knew...</p></div>
+                </div>
+                <div class="photo-card float-anim-2">
+                    <img src="p2.jpeg" alt="Memory">
+                    <div class="card-overlay"><p>My favorite view.</p></div>
+                </div>
+                <div class="photo-card float-anim-3">
+                    <img src="p3.jpeg" alt="Memory">
+                    <div class="card-overlay"><p>Always better together.</p></div>
+                </div>
+            </div>
+            <button class="romantic-btn center-btn" onclick="scrollToSection('special-message')">Read My Message</button>
+        </section>
+
+        <section id="special-message" class="message-section">
+            <div class="message-invitation">
+                <div class="border-decoration"></div>
+                <h2 class="romantic-title">A Message for You</h2>
+                <div class="message-content">
+                    <p>Before you read my heart in the letter below, I just wanted to say thank you.</p>
+                    <p>Thank you for being the light in my darkest days and the laughter in my happiest moments. You are my home, my adventure, and my greatest blessing. Every second with you is a second I cherish forever.</p>
+                </div>
+                <button class="romantic-btn" onclick="scrollToSection('letter-area')">Open My Letter ✉️</button>
+            </div>
+        </section>
+
+        <section id="letter-area" class="letter-section">
+            <div class="envelope-wrapper">
+                <div class="envelope">
+                    <div class="letter">
+                        <div class="letter-inner">
+                            <h2>To My North Star,</h2>
+                            <p>In the quiet rhythm of the world, your laughter is my favorite song. You are the grace in my day and the light in my darkest corners.</p>
+                            <p>They say the stars are far away, but I have found a whole galaxy in your eyes. On your birthday, I wish you see yourself as I do: a masterpiece in motion.</p>
+                            <p>Happy Birthday, my love. Today, tomorrow, and every heartbeat in between.</p>
+                            <p class="signature">Forever yours, <br> [Your Name]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="heart-seal">❤️</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
